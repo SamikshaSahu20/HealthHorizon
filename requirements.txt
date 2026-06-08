@@ -1,0 +1,4 @@
+streamlit>=1.0
+sqlalchemy>=1.4
+requests
+python-dotenv
